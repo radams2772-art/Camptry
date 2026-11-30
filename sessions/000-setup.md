@@ -1,2 +1,3 @@
 # Session 0 — Setup (2026-11-30)
-World created. Awaiting player character creation. Game begins in Saltmere at the Drowned Bell.
+World created. Player requested a post-apocalyptic modern setting; the moon-shard fantasy setting was replaced.
+Awaiting player character creation. Game begins at Gate 9, in The Lounge.

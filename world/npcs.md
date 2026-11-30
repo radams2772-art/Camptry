@@ -1,7 +1,7 @@
 # NPCs
 
-- **Mabbet Ostrow** — Drowned Bell owner. Big laugh, bigger memory, hears every rumor. Friendly.
-- **Assayer Quell Varn** — Lantern Compact official. Precise, polite, ruthless about contracts.
-- **Sister Ines** — wandering Hollow Choir preacher in Saltmere. Gentle voice, unsettling certainty.
-- **Captain Dorrit Hale** — Gray Warden at Gullrock Watch. Tired, honest, short on soldiers.
-- **Old Wenna** — Tidewife who sells charms in the Wreck Market. Speaks in riddles, never lies.
+- **Mabbet Ostrow** — runs The Lounge at Gate 9. Ex-flight attendant, big laugh, bigger memory, hears every rumor. Friendly.
+- **Councilor Quell Varn** — Gate 9's head of council. Precise, polite, ruthless about the community's survival. Keeps Hangar 2's key.
+- **Dr. Ines Okafor** — Saint Agnes's chief surgeon. Gentle voice, steel spine, will trade anything for antibiotics.
+- **Sergeant Dorrit Hale** — Remnant patrol leader. Tired, honest, follows orders she doesn't always believe in.
+- **Wenna "Dial" Price** — elderly radio operator in the Tower. Listens to every frequency, including the Static's broadcasts.

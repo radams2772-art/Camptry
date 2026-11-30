@@ -1,13 +1,15 @@
 # Locations
 
-## Saltmere (starting town)
-A fishing town grown into a boomtown. Stilted houses over tidal flats, Compact lanterns on every corner.
-- **The Drowned Bell** — tavern; owner Mabbet Ostrow. Rooms 5 sp/night.
-- **Compact Exchange** — shard assay house; prices posted daily.
-- **Wreck Market** — salvage stalls, cheap gear, questionable goods.
-- **Chapel of the Low Tide** — abandoned chapel; lights seen inside lately.
+## Gate 9 (starting settlement)
+A community of ~200 living in the dead Harrow Regional Airport. Planes stripped for parts, the terminal walled with luggage carts and concrete. Water from a rooftop catchment, gardens on the tarmac.
+- **The Lounge** — old airport bar turned trading post & canteen; run by Mabbet Ostrow. A cot costs 5 rounds/night.
+- **The Tower** — control tower; lookouts and the settlement's one working shortwave radio.
+- **Baggage Claim** — the market floor; swap stalls every third day.
+- **Hangar 2** — locked. The council says it's storage. Kids say they hear an engine at night.
 
 ## Nearby
-- **The Glasswood** (half a day north) — forest where shards fused with the trees.
-- **Vael's Thumb** (two days inland) — a crater with a fragment the size of a hill.
-- **Gullrock Watch** — Gray Warden fort on the cliff road.
+- **Harrow (the city)** — half a day east. Collapsed downtown, flooded subway, scavenger heaven, raider hunting ground.
+- **The Elevator** — waterfront grain elevator, the region's market.
+- **The Armory** — Remnant HQ on the north side.
+- **Saint Agnes Hospital** — west side, lit by a hydro micro-turbine.
+- **Route 61** — the shore highway. Static territory.
