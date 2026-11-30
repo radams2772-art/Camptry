@@ -1,4 +1,4 @@
-# Dane Kowalczyk
+# Theo Varga
 
 **Age:** 34 · **Height:** 6'2" · **Male** · **Level:** 1 · **XP:** 0 · **Gold:** 0 (trade: 40 rounds, 2 cigarettes, 1 radio)
 
@@ -35,4 +35,4 @@ Line worker for the regional power utility, climbing transmission towers in all 
 ## Notes
 Fear of: enclosed spaces where people can't see him coming.
 
-Quirk: counts everything under his breath (steps, rivets, cans, heartbeats). Genuinely annoyed when he loses count.
+Quirk: names every machine he fixes and apologizes to it when it breaks.
