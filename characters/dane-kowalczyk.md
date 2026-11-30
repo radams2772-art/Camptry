@@ -34,3 +34,5 @@ Line worker for the regional power utility, climbing transmission towers in all 
 
 ## Notes
 Fear of: enclosed spaces where people can't see him coming.
+
+Quirk: counts everything under his breath (steps, rivets, cans, heartbeats). Genuinely annoyed when he loses count.
