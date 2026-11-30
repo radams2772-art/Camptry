@@ -1,4 +1,4 @@
-# Jonah Brisk
+# Dane Kowalczyk
 
 **Age:** 34 · **Height:** 6'2" · **Male** · **Level:** 1 · **XP:** 0 · **Gold:** 0 (trade: 40 rounds, 2 cigarettes, 1 radio)
 
@@ -33,4 +33,4 @@ Line worker for the regional power utility, climbing transmission towers in all 
 - **Secret:** He once rewired a Remnant checkpoint's floodlights to go dark during a raid. He's not sure anyone knows it was him.
 
 ## Notes
-Fear of: enclosed spaces where people can't see him coming. Quirk: hums old pop songs while working.
+Fear of: enclosed spaces where people can't see him coming.
